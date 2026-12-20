@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer architectural shield -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,26L76,34.5V51.5C76,65.2 66.6,76.4 54,81C41.4,76.4 32,65.2 32,51.5V34.5L54,26Z"
+        android:strokeColor="#FF42D9D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Inner geometric shield accent -->
+    <path
+        android:fillColor="#1A42D9D0"
+        android:pathData="M54,32.5L69.5,38.5V50.8C69.5,60.6 62.9,68.8 54,72.4C45.1,68.8 38.5,60.6 38.5,50.8V38.5L54,32.5Z" />
+    <!-- Central check / sentinel beacon -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.5,53.5L51.2,59.2L63.5,46.8"
+        android:strokeColor="#FFF1F5F9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.8" />
+    <!-- Top apex diamond -->
+    <path
+        android:fillColor="#FF42D9D0"
+        android:pathData="M54,37.5L56.5,40L54,42.5L51.5,40Z" />
+</vector>
